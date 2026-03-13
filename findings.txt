@@ -1,0 +1,44 @@
+Network Traffic Investigation Findings
+
+Investigation Summary
+---------------------
+
+A network packet capture was performed using Wireshark to analyze outbound and inbound traffic from the host system.
+
+The objective of the investigation was to identify active protocols, analyze network communications, and determine whether any suspicious connections were present.
+
+Observed Protocols
+------------------
+
+The packet capture revealed the following protocols:
+
+- ICMP (generated from ping commands)
+- TCP
+- ARP
+
+These protocols are consistent with normal system network activity.
+
+IP Communications
+-----------------
+
+The system communicated with the following external IP address during the investigation:
+
+192.0.0.88 (associated with google.com)
+
+This communication occurred through ICMP echo requests and responses generated during network testing.
+
+Security Assessment
+-------------------
+
+No suspicious or malicious network activity was identified during the packet capture.
+
+The observed traffic appears to be legitimate system-generated traffic used to test connectivity.
+
+Conclusion
+----------
+
+The network traffic captured during this investigation appears to be normal operational traffic.
+
+No indicators of compromise were identified.
+
+Further monitoring and packet analysis would be recommended if suspicious behavior were reported by users or monitoring systems.

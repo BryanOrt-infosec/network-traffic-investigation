@@ -1,0 +1,13 @@
+Network Traffic Investigation Findings
+
+Protocols observed:
+- DNS
+- HTTPS
+- ICMP
+
+Domains contacted:
+- google.com
+- github.com
+- example.com
+
+No suspicious traffic observed during investigation.
